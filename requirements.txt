@@ -1,0 +1,8 @@
+# Python 3.9.25 (conda 가상환경 ai_ml_3)에서 확인한 버전
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
+pandas==2.3.3
+matplotlib==3.9.4
+torch==2.8.0
+# 영상 다운로드(p0)에는 파이썬 패키지가 아닌 외부 프로그램 yt-dlp, ffmpeg가 필요 (README 참고)

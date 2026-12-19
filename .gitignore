@@ -1,0 +1,29 @@
+# 원본·출력 영상: 저작권(유튜브)과 초상권(직접 촬영한 지인 영상) 때문에 올리지 않는다
+data/raw_videos/
+outputs/
+*.mp4
+
+# 스크립트로 다시 만들 수 있는 중간 산출물
+data/dataset/
+data/dataset_rot/
+data/processed/
+data/output/
+data/frames/
+# 라벨링 초안용 화면 좌표 추적 결과 (tools/track_sections.py로 다시 만듦)
+data/tracks/
+
+# 보고서 원본 (PDF는 별도 제출)
+report/*.pptx
+report/*.pdf
+
+# 파이썬·에디터
+__pycache__/
+*.pyc
+.vscode/
+
+# 강의 자료 (배포 권한 없음)
+Final_Project_Guide.pdf
+
+# 개인 작업 자료 (재현에 필요 없음)
+docs/exam_study_notes.md
+CLAUDE.md

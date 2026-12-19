@@ -1,0 +1,25 @@
+﻿video,start_sec,end_sec,label,direction,view,source,split,label_hint,hint_basis,move_dist,checked,note
+mycoach_front_01.mp4,14.40,16.27,running,right,front,self,test,,,1.8,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,19.07,20.34,side,right,front,self,test,,,1.2,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,27.20,28.47,running,left,front,self,test,,,1.2,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,31.10,32.27,running,left,front,self,test,,,1.1,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,34.40,36.04,running,left,front,self,test,,,1.5,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,65.01,66.87,running,right,front,self,test,,,1.8,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,69.31,70.61,side,right,front,self,test,,,1.2,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,72.84,74.41,running,right,front,self,test,,,1.5,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,77.17,78.84,side,left,front,self,test,,,1.6,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,81.67,82.91,running,left,front,self,test,,,1.1,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,85.11,86.64,running,left,front,self,test,,,1.4,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,95.34,96.74,side,right,front,self,test,,,1.3,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,99.2,100.04,side,right,front,self,test,,,1.6,boundary,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,102.08,103.51,running,right,front,self,test,,,1.3,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,106.31,107.54,running,left,front,self,test,,,1.1,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,109.88,110.88,running,left,front,self,test,,,0.9,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,112.74,114.04,side,left,front,self,test,,,1.2,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,121.28,122.75,side,right,front,self,test,,,1.4,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,124.58,125.75,side,right,front,self,test,,,1.1,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,127.75,129.08,side,right,front,self,test,,,1.2,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,131.88,133.25,running,left,front,self,test,,,1.3,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,135.61,136.85,running,left,front,self,test,,,1.1,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_01.mp4,139.15,140.21,hop,left,front,self,test,,,1.0,,좌우 이동만 확인됨 - 방향은 화면 기준 추정
+mycoach_front_02.mp4,9.00,10.50,exclude,right,front,self,test,,,1.4,,좌우 이동만 확인됨 - 방향은 화면 기준 추정

@@ -1,0 +1,39 @@
+
+[val] accuracy = 0.742  (46/62)
+rows=정답, cols=예측 ['hop', 'running', 'side']
+[[ 7  7  0]
+ [ 2 21  4]
+ [ 1  2 18]]
+클래스별 recall: {'hop': 0.5, 'running': 0.778, 'side': 0.857}
+클래스별 예측 개수: {'hop': 10, 'running': 30, 'side': 22}
+방향별 정확도:
+                    mean  count
+label   direction              
+hop     back        0.00      6
+        back_left   0.88      8
+running back_left   0.00      2
+        back_right  1.00     10
+        front       0.00      3
+        left        1.00     11
+        right       0.00      1
+side    back_right  0.00      1
+        front       0.60      5
+        right       1.00     15
+
+[test] accuracy = 0.696  (16/23)
+rows=정답, cols=예측 ['hop', 'running', 'side']
+[[1 0 0]
+ [2 9 2]
+ [1 2 6]]
+클래스별 recall: {'hop': 1.0, 'running': 0.692, 'side': 0.667}
+클래스별 예측 개수: {'hop': 4, 'running': 11, 'side': 8}
+방향별 정확도:
+                   mean  count
+label   direction             
+hop     left       1.00      1
+running left       0.78      9
+        right      0.50      4
+side    left       0.00      2
+        right      0.86      7
+
+저장: C:\ai_ml_3\final_project\results\exp03_s42_confusion_matrix.png

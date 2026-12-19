@@ -1,0 +1,4 @@
+﻿video,start_sec,end_sec,label,direction,view,source,split,label_hint,hint_basis,move_dist,checked,combo,note
+yt_cokcok_01.mp4,56.20,57.90,hop,back_left,front,https://www.youtube.com/watch?v=1lP7DfAS9Ws,,?,0:44 '좌측 후위동작' (보충 초안),0.20,,,"화면 오른쪽 0.20, 높이 -0.06 / 기존 초안은 돌아오는 동작만 잡혀서 보충함"
+yt_cokcok_01.mp4,61.67,63.80,hop,back_left,front,https://www.youtube.com/watch?v=1lP7DfAS9Ws,,?,0:44 '좌측 후위동작' (보충 초안),0.22,,,"화면 오른쪽 0.20, 높이 -0.10 / 기존 초안은 돌아오는 동작만 잡혀서 보충함"
+yt_cokcok_01.mp4,66.83,68.83,hop,back_left,front,https://www.youtube.com/watch?v=1lP7DfAS9Ws,,?,0:44 '좌측 후위동작' (보충 초안),0.21,,,"화면 오른쪽 0.19, 높이 -0.09 / 기존 초안은 돌아오는 동작만 잡혀서 보충함"

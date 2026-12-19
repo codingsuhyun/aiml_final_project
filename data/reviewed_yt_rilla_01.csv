@@ -1,0 +1,39 @@
+﻿video,start_sec,end_sec,label,direction,view,source,split,label_hint,hint_basis,move_dist,checked,note
+yt_rilla_01.mp4,13.8,16.5,running,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,자막: 첫번째 런닝스텝,0.47,,출발~피크 3초로 김. 시작점 확인 필요
+yt_rilla_01.mp4,19.6,20.9,running,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,자막: 첫번째 런닝스텝,0.62,,
+yt_rilla_01.mp4,24.1,25.5,running,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,자막: 첫번째 런닝스텝,0.63,,
+yt_rilla_01.mp4,35.7,36.1,exclude,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,자막: 두번째 사이드스텝,0.30,,
+yt_rilla_01.mp4,39.6,40.1,side,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,자막: 두번째 사이드스텝,0.36,,
+yt_rilla_01.mp4,42.7,43.2,side,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,자막: 두번째 사이드스텝,0.40,,
+yt_rilla_01.mp4,52.5,52.9,running,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,런닝 설명 자막 직후,0.48,,
+yt_rilla_01.mp4,61.7,62.1,side,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,사이드 설명 자막 직후,0.28,,
+yt_rilla_01.mp4,64.8,65.2,side,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,사이드 설명 자막 직후,0.28,,
+yt_rilla_01.mp4,73.5,74.4,running,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,거리 먼 쪽(멀리=런닝 설명),0.72,,격자상 발 번갈아 나감
+yt_rilla_01.mp4,77.3,78.1,running,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,거리 먼 쪽,0.63,,
+yt_rilla_01.mp4,82.9,83.5,side,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,거리 가까운 쪽(가까이=사이드 설명),0.45,,
+yt_rilla_01.mp4,86.3,86.9,side,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,거리 가까운 쪽,0.51,,거리가 중간값. 확인 필요
+yt_rilla_01.mp4,93.9,95.1,running,front_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,,제목에 스텝 이름 없음,0.53,,출발을 94.1로 수동 보정(앞은 정지). 선수가 화면 오른쪽 끝으로 감
+yt_rilla_01.mp4,98.0,98.7,running,front_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,running,거리 먼 쪽,0.66,,격자상 발 교차하며 나감
+yt_rilla_01.mp4,108.3,108.9,side,front_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,,제목에 스텝 이름 없음,0.56,,
+yt_rilla_01.mp4,112.4,113.2,side,front_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,,제목에 스텝 이름 없음,0.65,,
+yt_rilla_01.mp4,115.9,116.8,side,front_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,,제목에 스텝 이름 없음,0.77,,
+yt_rilla_01.mp4,122.6,123.6,running,front_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,,제목에 스텝 이름 없음,0.64,,
+yt_rilla_01.mp4,126.6,127.4,running,front_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,,제목에 스텝 이름 없음,0.59,,
+yt_rilla_01.mp4,135.7,136.8,running,right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,거리 먼 쪽,0.60,,
+yt_rilla_01.mp4,139.5,140.7,running,right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,거리 먼 쪽,0.67,,
+yt_rilla_01.mp4,147.4,148.1,side,right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,거리 가까운 쪽,0.39,,
+yt_rilla_01.mp4,150.3,151.0,side,right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,거리 가까운 쪽,0.38,,
+yt_rilla_01.mp4,157.5,158.4,running,left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,side,"제목: 사이드스텝, 거리 중간",0.43,,격자상 옆으로 끌어 이동
+yt_rilla_01.mp4,161.4,162.2,running,left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,,제목: 사이드스텝,0.51,,
+yt_rilla_01.mp4,178.0,179.7,running,back_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,,"제목에 스텝 이름 없음, 거리 먼 쪽",0.55,,
+yt_rilla_01.mp4,184.1,185.8,running,back_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,,"제목에 스텝 이름 없음, 거리 먼 쪽",0.54,,
+yt_rilla_01.mp4,192.5,193.5,side,back_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,,"제목에 스텝 이름 없음, 거리 가까운 쪽",0.31,,
+yt_rilla_01.mp4,199.2,200.8,side,back_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,,"제목에 스텝 이름 없음, 거리 가까운 쪽",0.34,,
+yt_rilla_01.mp4,204.0,205.2,side,back_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,,"제목에 스텝 이름 없음, 거리 가까운 쪽",0.34,,
+yt_rilla_01.mp4,218.8,220.1,hop,back_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,hop,자막: 홉 스텝(왼발 두 번),0.43,boundary,경계 수동 확인함(218.8-220.1)
+yt_rilla_01.mp4,224.4,225.5,hop,back_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,hop,자막: 홉 스텝(왼발 두 번),0.43,boundary,경계 수동 확인함(224.4-225.5)
+yt_rilla_01.mp4,238.9,240.4,running,back_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,hop,자막: 홉 스텝(왼발 두 번),0.51,,
+yt_rilla_01.mp4,244.4,245.7,running,back_left,diag,https://www.youtube.com/watch?v=iqxuxEubedU,,hop,자막: 홉 스텝(왼발 두 번),0.51,,
+yt_rilla_01.mp4,256.4,257.3,running,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,running,요약 자막: 멀리=런닝,0.42,,
+yt_rilla_01.mp4,260.4,261.1,side,front_right,front,https://www.youtube.com/watch?v=iqxuxEubedU,,side,요약 자막: 가까이=사이드,0.28,,
+yt_rilla_01.mp4,264.4,265.2,hop,back_left,front,https://www.youtube.com/watch?v=iqxuxEubedU,,hop,요약 자막: 좌측후위=홉,0.37,,정면 카메라의 유일한 홉

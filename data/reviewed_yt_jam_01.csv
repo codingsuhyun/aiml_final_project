@@ -1,0 +1,6 @@
+﻿video,start_sec,end_sec,label,direction,view,source,split,label_hint,hint_basis,move_dist,checked,note
+yt_jam_01.mp4,65.1,66.1,exclude,back_right,front,https://www.youtube.com/watch?v=Mnllhulytz8,,side,자막 '사이드스텝 - 교차하지 않고',1.6,boundary,준비 자세 뒤 첫 스텝부터인지 확인 / [12/16 exclude] p1(complexity 2)이 시범자 대신 옆의 코치를 추적 (골반 x 0.79 고정)
+yt_jam_01.mp4,69.44,70.2,exclude,back_right,diag,https://www.youtube.com/watch?v=Mnllhulytz8,,side,같은 시범을 광각 카메라로 다시 보여 줌,1.6,boundary,시점 확인 (diag로 둘지) / [12/16 exclude] p1(complexity 2)이 시범자 대신 옆의 코치를 추적 (골반 x 0.79 고정)
+yt_jam_01.mp4,196.16,197.0,hop,back_left,front,https://www.youtube.com/watch?v=Mnllhulytz8,,hop,자막 '홉스텝(깽깽이)',1.6,boundary,끝에 스윙이 들어가는지 확인 → 타구 직전에서 끊기
+yt_jam_01.mp4,200.87,201.6,hop,back_left,front,https://www.youtube.com/watch?v=Mnllhulytz8,,hop,자막 '홉스텝(깽깽이)' 2회째,1.2,boundary,끝에 스윙이 들어가는지 확인
+yt_jam_01.mp4,205.00,205.8,hop,back_left,diag,https://www.youtube.com/watch?v=Mnllhulytz8,,hop,홉 시범을 광각 카메라로 다시 보여 줌,1.2,boundary,골반 이동이 작아 자동 경계 신뢰도 낮음 - 경계 직접 확인

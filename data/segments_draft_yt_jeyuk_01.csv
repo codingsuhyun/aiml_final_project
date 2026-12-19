@@ -1,0 +1,13 @@
+﻿video,start_sec,end_sec,label,direction,view,source,split,label_hint,hint_basis,move_dist,checked,combo,note
+yt_jeyuk_01.mp4,4.70,6.33,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"1바퀴 1번째, 예상 방향 front_right(우측 전위)",0.38,,,"반전 화면 기준 왼쪽 0.33, 카메라로 다가옴 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,8.43,9.97,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"1바퀴 2번째, 예상 방향 right(우측 드라이브)",0.29,,,"반전 화면 기준 왼쪽 0.29 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,12.27,14.93,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"1바퀴 3번째, 예상 방향 back_right(우측 후위)",0.23,,,"반전 화면 기준 왼쪽 0.14, 카메라에서 멀어짐 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,17.03,18.63,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"1바퀴 4번째, 예상 방향 front_left(좌측 전위)",0.31,,,"반전 화면 기준 오른쪽 0.27, 카메라로 다가옴 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,20.83,22.33,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"1바퀴 5번째, 예상 방향 left(좌측 드라이브)",0.26,,,"반전 화면 기준 오른쪽 0.26, 카메라로 다가옴 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,25.13,26.57,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"1바퀴 6번째, 예상 방향 back_left(좌측 후위)",0.24,,,"반전 화면 기준 오른쪽 0.18, 카메라에서 멀어짐 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,32.53,34.17,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"2바퀴 1번째, 예상 방향 front_right(우측 전위)",0.38,,,"반전 화면 기준 왼쪽 0.33, 카메라로 다가옴 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,36.27,37.80,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"2바퀴 2번째, 예상 방향 right(우측 드라이브)",0.29,,,"반전 화면 기준 왼쪽 0.29 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,40.10,42.53,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"2바퀴 3번째, 예상 방향 back_right(우측 후위)",0.23,,,"반전 화면 기준 왼쪽 0.13, 카메라에서 멀어짐 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,44.87,46.47,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"2바퀴 4번째, 예상 방향 front_left(좌측 전위)",0.31,,,"반전 화면 기준 오른쪽 0.27, 카메라로 다가옴 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,48.67,50.17,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"2바퀴 5번째, 예상 방향 left(좌측 드라이브)",0.26,,,"반전 화면 기준 오른쪽 0.26, 카메라로 다가옴 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"
+yt_jeyuk_01.mp4,52.97,54.40,,,front,https://www.youtube.com/watch?v=hhMZgbJgLFU,,?,"2바퀴 6번째, 예상 방향 back_left(좌측 후위)",0.24,,,"반전 화면 기준 오른쪽 0.18, 카메라에서 멀어짐 / 거울모드: 툴에서 '좌우반전 보기' 켜고 검토 / 끝=가장 멀리 간 지점, 타구 직전으로 조정"

@@ -1,0 +1,35 @@
+Device: cpu
+Class weights: [1.851 0.826 0.801]
+Epoch 01/30 | Train Loss: 1.0188 | Train Acc: 0.503 | Val Loss: 0.8363 | Val Acc: 0.710
+Epoch 02/30 | Train Loss: 0.8132 | Train Acc: 0.702 | Val Loss: 0.7431 | Val Acc: 0.694
+Epoch 03/30 | Train Loss: 0.6960 | Train Acc: 0.634 | Val Loss: 0.6526 | Val Acc: 0.726
+Epoch 04/30 | Train Loss: 0.5178 | Train Acc: 0.770 | Val Loss: 0.5497 | Val Acc: 0.758
+Epoch 05/30 | Train Loss: 0.4357 | Train Acc: 0.839 | Val Loss: 0.6527 | Val Acc: 0.726
+Epoch 06/30 | Train Loss: 0.3837 | Train Acc: 0.845 | Val Loss: 0.6320 | Val Acc: 0.694
+Epoch 07/30 | Train Loss: 0.3169 | Train Acc: 0.876 | Val Loss: 0.5285 | Val Acc: 0.758
+Epoch 08/30 | Train Loss: 0.3044 | Train Acc: 0.857 | Val Loss: 0.6177 | Val Acc: 0.710
+Epoch 09/30 | Train Loss: 0.2179 | Train Acc: 0.907 | Val Loss: 0.6135 | Val Acc: 0.774
+Epoch 10/30 | Train Loss: 0.2360 | Train Acc: 0.938 | Val Loss: 0.5905 | Val Acc: 0.790
+Epoch 11/30 | Train Loss: 0.2568 | Train Acc: 0.882 | Val Loss: 0.5660 | Val Acc: 0.774
+Epoch 12/30 | Train Loss: 0.1667 | Train Acc: 0.938 | Val Loss: 0.6151 | Val Acc: 0.742
+Epoch 13/30 | Train Loss: 0.3104 | Train Acc: 0.901 | Val Loss: 0.9868 | Val Acc: 0.742
+Epoch 14/30 | Train Loss: 0.3311 | Train Acc: 0.857 | Val Loss: 0.9336 | Val Acc: 0.742
+Epoch 15/30 | Train Loss: 0.2342 | Train Acc: 0.888 | Val Loss: 0.5741 | Val Acc: 0.806
+Epoch 16/30 | Train Loss: 0.1855 | Train Acc: 0.938 | Val Loss: 0.5484 | Val Acc: 0.790
+Epoch 17/30 | Train Loss: 0.1347 | Train Acc: 0.938 | Val Loss: 0.6796 | Val Acc: 0.710
+Epoch 18/30 | Train Loss: 0.1326 | Train Acc: 0.950 | Val Loss: 0.5596 | Val Acc: 0.806
+Epoch 19/30 | Train Loss: 0.1593 | Train Acc: 0.944 | Val Loss: 0.6984 | Val Acc: 0.742
+Epoch 20/30 | Train Loss: 0.0930 | Train Acc: 0.963 | Val Loss: 0.6096 | Val Acc: 0.823
+Epoch 21/30 | Train Loss: 0.0843 | Train Acc: 0.975 | Val Loss: 0.6737 | Val Acc: 0.758
+Epoch 22/30 | Train Loss: 0.0935 | Train Acc: 0.975 | Val Loss: 0.6997 | Val Acc: 0.742
+Epoch 23/30 | Train Loss: 0.0798 | Train Acc: 0.975 | Val Loss: 0.6657 | Val Acc: 0.823
+Epoch 24/30 | Train Loss: 0.0990 | Train Acc: 0.944 | Val Loss: 0.9831 | Val Acc: 0.710
+Epoch 25/30 | Train Loss: 0.0751 | Train Acc: 0.988 | Val Loss: 0.7077 | Val Acc: 0.823
+Epoch 26/30 | Train Loss: 0.0479 | Train Acc: 0.988 | Val Loss: 0.8031 | Val Acc: 0.758
+Epoch 27/30 | Train Loss: 0.0407 | Train Acc: 0.994 | Val Loss: 0.8380 | Val Acc: 0.758
+Epoch 28/30 | Train Loss: 0.1280 | Train Acc: 0.957 | Val Loss: 0.7607 | Val Acc: 0.758
+Epoch 29/30 | Train Loss: 0.0877 | Train Acc: 0.950 | Val Loss: 0.7848 | Val Acc: 0.806
+Epoch 30/30 | Train Loss: 0.0463 | Train Acc: 1.000 | Val Loss: 0.8206 | Val Acc: 0.774
+
+Training completed.
+Best validation accuracy: 0.823
