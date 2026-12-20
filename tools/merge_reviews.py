@@ -8,7 +8,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # 프로젝
 DATA = os.path.join(ROOT, "data")                             # data 폴더
 OUT = os.path.join(DATA, "segments.csv")                      # 최종 라벨 파일
 
-# CLAUDE.md 8절에서 정한 열 8개 (보조 열 label_hint, note 등은 버린다)
+# segments.csv의 기본 열 8개 (README 4절 데이터, 보조 열 label_hint, note 등은 버린다)
 # [12/19 추가] combo: 섞인 스텝을 나눈 조각끼리 같은 번호 (단독 시범은 빈칸). p1·p2는 열 이름으로 읽으므로 영향 없음
 FIELDS = ["video", "start_sec", "end_sec", "label", "direction", "view", "source", "split", "combo"]
 

@@ -14,7 +14,7 @@ import mediapipe as mp
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW_VIDEO_DIR = os.path.join(ROOT, "data", "raw_videos")
 RAW_KEYPOINT_DIR = os.path.join(ROOT, "data", "raw_keypoints")     # 학습·검증 영상 키포인트
-RAW_TEST_DIR = os.path.join(ROOT, "data", "test_keypoints")        # 테스트 영상 키포인트 (CLAUDE.md 4절)
+RAW_TEST_DIR = os.path.join(ROOT, "data", "test_keypoints")        # 테스트 영상 키포인트 (README 4절 데이터)
 SEGMENTS_CSV = os.path.join(ROOT, "data", "segments.csv")          # [추가] 구간 라벨 파일
 
 MARGIN = 1.0      # [추가] 구간 앞뒤로 더 추출할 시간(초). 추적이 안정될 시간을 주기 위함

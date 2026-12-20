@@ -10,7 +10,7 @@
   | val | yt_mabro_01 (front/diag) | 14 | 27 | 21 | 62 |
   | test | mycoach_front_01 (직접 촬영, 세로, front) | 1 | 13 | 9 | 23 |
 
-  - 라벨 기준: CLAUDE.md 1절 동작 정의. 코치 자막의 스텝 이름과 다르게 라벨한 구간 다수(예: mabro_01 사이드 연습 구간 12개 → running). exclude 25구간
+  - 라벨 기준: README 맨 위 클래스 표의 동작 정의. 코치 자막의 스텝 이름과 다르게 라벨한 구간 다수(예: mabro_01 사이드 연습 구간 12개 → running). exclude 25구간
 - 설정
   - 키포인트: MediaPipe Pose `pose_world_landmarks` (complexity 2, 골반 중심 원점, y 뒤집기), 구간 ±1초만 추출
   - 시퀀스: 구간 하나를 시간축 30등분 선형 보간 → (30, 99). 슬라이딩 윈도우 사용 안 함
