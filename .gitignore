@@ -15,6 +15,8 @@ data/tracks/
 # 보고서 원본 (PDF는 별도 제출)
 report/*.pptx
 report/*.pdf
+# 보고서용 캡처 (테스트 선수 얼굴이 흐림 처리돼 있어도 레포에는 올리지 않음)
+report/img/
 
 # 파이썬·에디터
 __pycache__/
